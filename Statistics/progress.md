@@ -1,6 +1,6 @@
 # Estatísticas — HackerRank
 
-Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listagem pública de desafios dos tracks `cpp` e `java` do HackerRank (consultada em dez/2026 via API interna `/rest/contests/master/tracks/{cpp,java}/challenges`).
+Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listagem pública de desafios dos tracks `cpp` e `java` do HackerRank (consultada em dez/2026, incluindo `difficulty_name` oficial de cada desafio).
 
 ## Resumo
 
@@ -10,6 +10,16 @@ Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listag
 | Java | 12 | 64 | 18.8% | 52 |
 
 **Total: 30/108 desafios (27.8%)** — 46 submissões no export, 324 hackos, certificação SQL (Advanced) verificada.
+
+## Progresso por dificuldade
+
+| Linguagem | Dificuldade | Resolvidos | Total | Progresso |
+|---|---|---|---|---|
+| C++ | Easy | 17 | 27 | 63% |
+| C++ | Medium | 1 | 13 | 8% |
+| C++ | Hard | 0 | 4 | 0% |
+| Java | Easy | 12 | 48 | 25% |
+| Java | Medium | 0 | 16 | 0% |
 
 ## Progresso por subdomínio
 
@@ -30,126 +40,128 @@ Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listag
 | Java | Exception Handling | 0 | 2 | 0% |
 | Java | Advanced | 0 | 12 | 0% |
 
-## O que falta — C++
+## O que falta
 
-### Strings — 2/3 resolvidos
+### C++
 
-- [ ] Attribute Parser (Medium)
+#### Strings — 2/3 resolvidos
 
-### Classes — 4/8 resolvidos
+- [ ] Attribute Parser _(Medium)_
 
-- [ ] Inherited Code (Medium)
-- [ ] Exceptional Server (Medium)
-- [ ] Virtual Functions (Medium)
-- [ ] Abstract Classes - Polymorphism (Hard)
+#### Classes — 4/8 resolvidos
 
-### STL — 3/7 resolvidos
+- [ ] Inherited Code _(Medium)_
+- [ ] Exceptional Server _(Medium)_
+- [ ] Virtual Functions _(Medium)_
+- [ ] Abstract Classes - Polymorphism _(Hard)_
 
-- [ ] Vector-Erase
-- [ ] Lower Bound-STL
-- [ ] Sets-STL
-- [ ] Maps-STL
+#### STL — 3/7 resolvidos
 
-### Inheritance — 0/5 resolvidos
+- [ ] Vector-Erase _(Easy)_
+- [ ] Lower Bound-STL _(Easy)_
+- [ ] Sets-STL _(Easy)_
+- [ ] Maps-STL _(Easy)_
 
-- [ ] Inheritance Introduction
-- [ ] Rectangle Area
-- [ ] Multi Level Inheritance
-- [ ] Accessing Inherited Functions (Medium)
-- [ ] Magic Spells (Hard)
+#### Inheritance — 0/5 resolvidos
 
-### Debugging — 0/4 resolvidos
+- [ ] Inheritance Introduction _(Easy)_
+- [ ] Rectangle Area _(Easy)_
+- [ ] Multi Level Inheritance _(Easy)_
+- [ ] Accessing Inherited Functions _(Medium)_
+- [ ] Magic Spells _(Hard)_
 
-- [ ] Hotel Prices (Medium)
-- [ ] Cpp exception handling (Medium)
-- [ ] Overloading Ostream Operator (Medium)
-- [ ] Messages Order (Medium)
+#### Debugging — 0/4 resolvidos
 
-### Other Concepts — 0/8 resolvidos
+- [ ] Hotel Prices _(Medium)_
+- [ ] Cpp exception handling _(Medium)_
+- [ ] Overloading Ostream Operator _(Medium)_
+- [ ] Messages Order _(Medium)_
 
-- [ ] C++ Class Templates
-- [ ] Preprocessor Solution
-- [ ] Operator Overloading (Medium)
-- [ ] Overload Operators
-- [ ] Attending Workshops (Medium)
-- [ ] C++ Class Template Specialization (Medium)
-- [ ] C++ Variadics (Hard)
-- [ ] Bit Array (Hard)
+#### Other Concepts — 0/8 resolvidos
 
-## O que falta — Java
+- [ ] C++ Class Templates _(Easy)_
+- [ ] Preprocessor Solution _(Easy)_
+- [ ] Operator Overloading _(Medium)_
+- [ ] Overload Operators _(Easy)_
+- [ ] Attending Workshops _(Medium)_
+- [ ] C++ Class Template Specialization _(Medium)_
+- [ ] C++ Variadics _(Hard)_
+- [ ] Bit Array _(Hard)_
 
-### Introduction — 12/13 resolvidos
+### Java
 
-- [ ] Java Currency Formatter
+#### Introduction — 12/13 resolvidos
 
-### Strings — 0/11 resolvidos
+- [ ] Java Currency Formatter _(Easy)_
 
-- [ ] Java Strings Introduction
-- [ ] Java Substring
-- [ ] Java Substring Comparisons
-- [ ] Java String Reverse
-- [ ] Java Anagrams
-- [ ] Java String Tokens
-- [ ] Pattern Syntax Checker
-- [ ] Java Regex (Medium)
-- [ ] Java Regex 2 - Duplicate Words (Medium)
-- [ ] Valid Username Regular Expression
-- [ ] Tag Content Extractor (Medium)
+#### Strings — 0/11 resolvidos
 
-### BigNumber — 0/3 resolvidos
+- [ ] Java Strings Introduction _(Easy)_
+- [ ] Java Substring _(Easy)_
+- [ ] Java Substring Comparisons _(Easy)_
+- [ ] Java String Reverse _(Easy)_
+- [ ] Java Anagrams _(Easy)_
+- [ ] Java String Tokens _(Easy)_
+- [ ] Pattern Syntax Checker _(Easy)_
+- [ ] Java Regex _(Medium)_
+- [ ] Java Regex 2 - Duplicate Words _(Medium)_
+- [ ] Valid Username Regular Expression _(Easy)_
+- [ ] Tag Content Extractor _(Medium)_
 
-- [ ] Java BigDecimal (Medium)
-- [ ] Java Primality Test
-- [ ] Java BigInteger
+#### BigNumber — 0/3 resolvidos
 
-### Data Structures — 0/15 resolvidos
+- [ ] Java BigDecimal _(Medium)_
+- [ ] Java Primality Test _(Easy)_
+- [ ] Java BigInteger _(Easy)_
 
-- [ ] Java 1D Array
-- [ ] Java 2D Array
-- [ ] Java Subarray
-- [ ] Java Arraylist
-- [ ] Java 1D Array (Part 2) (Medium)
-- [ ] Java List
-- [ ] Java Map
-- [ ] Java Stack (Medium)
-- [ ] Java Hashset
-- [ ] Java Generics
-- [ ] Java Comparator (Medium)
-- [ ] Java Sort
-- [ ] Java Dequeue (Medium)
-- [ ] Java BitSet
-- [ ] Java Priority Queue (Medium)
+#### Data Structures — 0/15 resolvidos
 
-### Object Oriented Programming — 0/8 resolvidos
+- [ ] Java 1D Array _(Easy)_
+- [ ] Java 2D Array _(Easy)_
+- [ ] Java Subarray _(Easy)_
+- [ ] Java Arraylist _(Easy)_
+- [ ] Java 1D Array (Part 2) _(Medium)_
+- [ ] Java List _(Easy)_
+- [ ] Java Map _(Easy)_
+- [ ] Java Stack _(Medium)_
+- [ ] Java Hashset _(Easy)_
+- [ ] Java Generics _(Easy)_
+- [ ] Java Comparator _(Medium)_
+- [ ] Java Sort _(Easy)_
+- [ ] Java Dequeue _(Medium)_
+- [ ] Java BitSet _(Easy)_
+- [ ] Java Priority Queue _(Medium)_
 
-- [ ] Java Inheritance I
-- [ ] Java Inheritance II
-- [ ] Java Abstract Class
-- [ ] Java Interface
-- [ ] Java Method Overriding
-- [ ] Java Method Overriding 2 (Super Keyword)
-- [ ] Java Instanceof keyword
-- [ ] Java Iterator
+#### Object Oriented Programming — 0/8 resolvidos
 
-### Exception Handling — 0/2 resolvidos
+- [ ] Java Inheritance I _(Easy)_
+- [ ] Java Inheritance II _(Easy)_
+- [ ] Java Abstract Class _(Easy)_
+- [ ] Java Interface _(Easy)_
+- [ ] Java Method Overriding _(Easy)_
+- [ ] Java Method Overriding 2 (Super Keyword) _(Easy)_
+- [ ] Java Instanceof keyword _(Easy)_
+- [ ] Java Iterator _(Easy)_
 
-- [ ] Java Exception Handling (Try-catch)
-- [ ] Java Exception Handling
+#### Exception Handling — 0/2 resolvidos
 
-### Advanced — 0/12 resolvidos
+- [ ] Java Exception Handling (Try-catch) _(Easy)_
+- [ ] Java Exception Handling _(Easy)_
 
-- [ ] Java Varargs - Simple Addition
-- [ ] Java Reflection - Attributes
-- [ ] Can You Access? (Medium)
-- [ ] Prime Checker (Medium)
-- [ ] Java Factory Pattern
-- [ ] Java Singleton Pattern
-- [ ] Java Visitor Pattern (Medium)
-- [ ] Java Annotations (Medium)
-- [ ] Covariant Return Types
-- [ ] Java Lambda Expressions (Medium)
-- [ ] Java MD5 (Medium)
-- [ ] Java SHA-256 (Medium)
+#### Advanced — 0/12 resolvidos
+
+- [ ] Java Varargs - Simple Addition _(Easy)_
+- [ ] Java Reflection - Attributes _(Easy)_
+- [ ] Can You Access? _(Medium)_
+- [ ] Prime Checker _(Medium)_
+- [ ] Java Factory Pattern _(Easy)_
+- [ ] Java Singleton Pattern _(Easy)_
+- [ ] Java Visitor Pattern _(Medium)_
+- [ ] Java Annotations _(Medium)_
+- [ ] Covariant Return Types _(Easy)_
+- [ ] Java Lambda Expressions _(Medium)_
+- [ ] Java MD5 _(Medium)_
+- [ ] Java SHA-256 _(Medium)_
 
 ## Desafios resolvidos
 

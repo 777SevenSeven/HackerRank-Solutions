@@ -49,7 +49,17 @@ Challenge totals come from the public HackerRank `cpp` and `java` tracks (108 ch
 | Exception Handling | 0 | 2 | 0% |
 | Advanced | 0 | 12 | 0% |
 
-The full checklist of remaining challenges is in [Statistics/progress.md](Statistics/progress.md).
+### By difficulty
+
+| Language | Difficulty | Solved | Total | Progress |
+|---|---|---|---|---|
+| C++ | Easy | 17 | 27 | 63% |
+| C++ | Medium | 1 | 13 | 8% |
+| C++ | Hard | 0 | 4 | 0% |
+| Java | Easy | 12 | 48 | 25% |
+| Java | Medium | 0 | 16 | 0% |
+
+The Java track has no Hard challenges. The full checklist of remaining challenges — with difficulty labels — is in [Statistics/progress.md](Statistics/progress.md).
 
 ## Certification: SQL (Advanced)
 
