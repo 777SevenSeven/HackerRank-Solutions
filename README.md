@@ -1,157 +1,188 @@
-# HackerRank Solutions
+# 🏆 HackerRank Solutions
 
-[![Challenges solved](https://img.shields.io/badge/challenges%20solved-30%2F108%20(27.8%25)-brightgreen)](Statistics/progress.md)
-[![Hackos](https://img.shields.io/badge/hackos-324-blue)](https://www.hackerrank.com/profile/andrequeirozz)
-[![Certification](https://img.shields.io/badge/certification-SQL%20(Advanced)-orange)](https://www.hackerrank.com/certificates/94fd64ba3916)
-
-Solutions to [HackerRank](https://www.hackerrank.com) challenges from the account [@andrequeirozz](https://www.hackerrank.com/profile/andrequeirozz).
-
-> Português: veja [README.pt-BR.md](README.pt-BR.md).
+**André Queiroz** · Computer Engineering Student at **UTFPR** · [🇧🇷 Versão em Português](README.pt-BR.md)
 
 ![C++ badge](assets/badges/cpp-badge.svg) ![Java badge](assets/badges/java-badge.svg)
 
-## Profile
+Public technical portfolio with **30 accepted solutions** (score **100%**) across the **C++** and **Java** practice tracks on [HackerRank](https://www.hackerrank.com/profile/andrequeirozz), organized by **language** and **official track subdomain** — extracted from the account's official data export.
 
-| Metric | Value |
-|---|---|
-| User | [@andrequeirozz](https://www.hackerrank.com/profile/andrequeirozz) |
-| Country | Brazil |
-| Hackos | 324 |
-| Challenges solved (score 100%) | 30 / 108 (27.8%) |
-| Certifications | [SQL (Advanced)](https://www.hackerrank.com/certificates/94fd64ba3916) — verified (source: [public profile](https://www.hackerrank.com/profile/andrequeirozz)) |
-| Practice rank — C++ track | #146,890 (270 pts) |
-| Practice rank — Java track | #625,763 (113 pts) |
-| Contests / ELO rating | None yet — no rated contest participation |
-| GitHub | [777SevenSeven](https://github.com/777SevenSeven) |
+---
 
-> **About ranking:** HackerRank has no single global leaderboard. Practice tracks rank users by points per domain (shown above, from the public `scores_elo` endpoint); rated contests use an ELO rating with per-contest global rank and medals. This account has not participated in rated contests yet, so there is no ELO rating or medals.
+## 🏆 HackerRank Achievements
 
-## Progress
+[![Challenges solved](https://img.shields.io/badge/Challenges%20Solved-30%20of%20108%20%2827.8%25%29-brightgreen)](Statistics/progress.md)
+[![Hackos](https://img.shields.io/badge/Hackos-324-blue)](https://www.hackerrank.com/profile/andrequeirozz)
+[![C++ rank](https://img.shields.io/badge/C%2B%2B%20Leaderboard-%23146%2C890%20%28270%20pts%29-informational)](https://www.hackerrank.com/domains/cpp)
+[![Certification](https://img.shields.io/badge/Certification-SQL%20%28Advanced%29-orange)](https://www.hackerrank.com/certificates/94fd64ba3916)
 
-Challenge totals come from the public HackerRank `cpp` and `java` tracks (108 challenges combined, checked Dec/2026).
+| Metric | Achievement | Context / Reference |
+|:---|:---|:---|
+| ✅ **Accepted solutions** | **30** | Best submission per challenge, all at **100% score** (46 total submissions in the export) |
+| 📚 **Challenges solved** | **30 of 108** | **27.8%** of the C++ (44) + Java (64) practice tracks |
+| 🥇 **C++ track** | **18 of 44** | **40.9%** — leaderboard rank **#146,890** (270 pts) |
+| ☕ **Java track** | **12 of 64** | **18.8%** — leaderboard rank **#625,763** (113 pts) |
+| ⭐ **Hackos** | **324** | Points earned across all HackerRank activities |
+| 📜 **Certification** | **SQL (Advanced)** | Verified certificate — 60 min, 2 questions ([credential](https://www.hackerrank.com/certificates/94fd64ba3916)) |
+| 🏅 **Contests / ELO** | — | No rated contest participation yet |
 
-| Language | Solved | Total | Progress | Remaining |
-|---|---|---|---|---|
-| C++ | 18 | 44 | 40.9% | 26 |
-| Java | 12 | 64 | 18.8% | 52 |
-| **Total** | **30** | **108** | **27.8%** | **78** |
+> *Metrics snapshot as of **December 16, 2026** — rankings and track totals may have changed since. Sources: official HackerRank data export + public track/leaderboard endpoints.*
 
-### C++ by subdomain
+---
+
+## 🧭 Quick Navigation
+
+| Looking for... | Section |
+|:---|:---|
+| 🏆 Rankings, points & statistics | [HackerRank Achievements](#-hackerrank-achievements) |
+| 📊 Progress by subdomain | [Progress by Subdomain](#-progress-by-subdomain) |
+| 🎯 Difficulty distribution | [Difficulty Distribution](#-difficulty-distribution) |
+| 💻 Language breakdown | [Languages Used](#-languages-used) |
+| 🧩 Concepts covered | [Concepts Covered](#-concepts-covered) |
+| 📑 All 30 solutions | [Challenges Solved](#-challenges-solved) |
+| ⏳ Remaining challenges | [What's Missing](#-whats-missing) |
+| 📁 Repository layout | [Folder Structure](#-folder-structure) |
+| 🔧 How the data was extracted | [Methodology & Credits](#-methodology--credits) |
+
+---
+
+## 📊 Progress by Subdomain
 
 | Subdomain | Solved | Total | Progress |
-|---|---|---|---|
-| Introduction | 9 | 9 | 100% |
-| Strings | 2 | 3 | 67% |
-| Classes | 4 | 8 | 50% |
-| STL | 3 | 7 | 43% |
-| Inheritance | 0 | 5 | 0% |
-| Debugging | 0 | 4 | 0% |
-| Other Concepts | 0 | 8 | 0% |
+|:---|:---:|:---:|:---:|
+| [C++ — Introduction](Cpp/Introduction/) | 9 | 9 | 100% ✅ |
+| [C++ — Strings](Cpp/Strings/) | 2 | 3 | 67% |
+| [C++ — Classes](Cpp/Classes/) | 4 | 8 | 50% |
+| [C++ — STL](Cpp/STL/) | 3 | 7 | 43% |
+| C++ — Inheritance | 0 | 5 | 0% |
+| C++ — Debugging | 0 | 4 | 0% |
+| C++ — Other Concepts | 0 | 8 | 0% |
+| [Java — Introduction](Java/Introduction/) | 12 | 13 | 92% |
+| Java — Strings | 0 | 11 | 0% |
+| Java — BigNumber | 0 | 3 | 0% |
+| Java — Data Structures | 0 | 15 | 0% |
+| Java — Object Oriented Programming | 0 | 8 | 0% |
+| Java — Exception Handling | 0 | 2 | 0% |
+| Java — Advanced | 0 | 12 | 0% |
 
-### Java by subdomain
+---
 
-| Subdomain | Solved | Total | Progress |
-|---|---|---|---|
-| Introduction | 12 | 13 | 92% |
-| Strings | 0 | 11 | 0% |
-| BigNumber | 0 | 3 | 0% |
-| Data Structures | 0 | 15 | 0% |
-| Object Oriented Programming | 0 | 8 | 0% |
-| Exception Handling | 0 | 2 | 0% |
-| Advanced | 0 | 12 | 0% |
+## 🎯 Difficulty Distribution
 
-### By difficulty
+| Language | Easy | Medium | Hard |
+|:---|:---:|:---:|:---:|
+| C++ | 17 / 27 (63%) | 1 / 13 (8%) | 0 / 4 (0%) |
+| Java | 12 / 48 (25%) | 0 / 16 (0%) | — (no Hard challenges) |
 
-| Language | Difficulty | Solved | Total | Progress |
-|---|---|---|---|---|
-| C++ | Easy | 17 | 27 | 63% |
-| C++ | Medium | 1 | 13 | 8% |
-| C++ | Hard | 0 | 4 | 0% |
-| Java | Easy | 12 | 48 | 25% |
-| Java | Medium | 0 | 16 | 0% |
+---
 
-The Java track has no Hard challenges. The full checklist of remaining challenges — with difficulty labels — is in [Statistics/progress.md](Statistics/progress.md).
+## 💻 Languages Used
 
-## Certification: SQL (Advanced)
+| Language | Solutions | Track coverage |
+|:---|:---:|:---|
+| **C++** | 18 | Introduction, Strings, Classes, STL |
+| **Java** | 12 | Introduction |
 
-Details from the [official certification page](https://www.hackerrank.com/skills-verification/sql_advanced) and [HackerRank certification docs](https://help.hackerrank.com/articles/2563639100-introduction-to-certification):
+---
 
-| Item | Detail |
-|---|---|
-| Format | Timed assessment, proctored via webcam/screen share |
-| Duration | 60 minutes |
-| Questions | 2 |
-| Topics assessed | Query optimization, data modeling, indexing, window functions, pivots |
-| Broader competencies | Advanced joins and set operations, stored procedures and functions, correlated/advanced subqueries, performance tuning with execution plans, recursive CTEs |
-| Cost | Free |
-| Result | Verified certificate, shareable via Credly |
+## 🧩 Concepts Covered
 
-## Structure
+Verified across the accepted solutions in this repository:
 
-```
-HackerRank-Solutions/
-├── README.md
-├── README.pt-BR.md
-├── Cpp/                        # 18 solutions — official HackerRank subdomains
-│   ├── Introduction/           # 9/9 solved
-│   ├── Strings/                # 2/3 solved
-│   ├── Classes/                # 4/8 solved
-│   └── STL/                    # 3/7 solved
-├── Java/                       # 12 solutions — official HackerRank subdomains
-│   └── Introduction/           # 12/13 solved
-└── Statistics/
-    └── progress.md             # per-subdomain progress + remaining-challenge checklist
-```
+- **C++**: iostream/stdio I/O, functions, pointers, arrays & variable-length arrays, classes & objects, structs, STL (`vector`, `deque`, sort/lower_bound idioms), `stringstream`
+- **Java**: standard I/O (`Scanner`, `BufferedReader`), formatted output (`String.format`), loops, primitive/wrapper types, `StringBuilder`, `Date`/`Calendar`, static initialization blocks
 
-Folders mirror the official HackerRank track taxonomy; subdomains with no solved challenges yet (C++ Inheritance, Debugging, Other Concepts; all Java subdomains except Introduction) will be created as they are completed.
+---
 
-## Challenges solved
+## 📑 Challenges Solved
 
 Every solution below reached **100% score** — the best submission per challenge (46 total submissions in the export; 5 failed attempts were superseded by later ones).
 
 ### C++ (18)
 
-| Challenge | Subdomain | Difficulty | Score |
-|---|---|---|---|
-| [Say "Hello, World!" With C++](Cpp/Introduction/Say-Hello-World-With-Cpp.cpp) | Introduction | Easy | 100% |
-| [Input and Output](Cpp/Introduction/Input-and-Output.cpp) | Introduction | Easy | 100% |
-| [Basic Data Types](Cpp/Introduction/Basic-Data-Types.cpp) | Introduction | Easy | 100% |
-| [Conditional Statements](Cpp/Introduction/Conditional-Statements.cpp) | Introduction | Easy | 100% |
-| [For Loop](Cpp/Introduction/For-Loop.cpp) | Introduction | Easy | 100% |
-| [Functions](Cpp/Introduction/Functions.cpp) | Introduction | Easy | 100% |
-| [Pointer](Cpp/Introduction/Pointer.cpp) | Introduction | Easy | 100% |
-| [Arrays Introduction](Cpp/Introduction/Arrays-Introduction.cpp) | Introduction | Easy | 100% |
-| [Variable Sized Arrays](Cpp/Introduction/Variable-Sized-Arrays.cpp) | Introduction | Easy | 100% |
-| [StringStream](Cpp/Strings/StringStream.cpp) | Strings | Easy | 100% |
-| [Strings](Cpp/Strings/Strings.cpp) | Strings | Easy | 100% |
-| [Structs](Cpp/Classes/Structs.cpp) | Classes | Easy | 100% |
-| [Class](Cpp/Classes/Class.cpp) | Classes | Easy | 100% |
-| [Classes and Objects](Cpp/Classes/Classes-and-Objects.cpp) | Classes | Easy | 100% |
-| [Box It!](Cpp/Classes/Box-It.cpp) | Classes | Easy | 100% |
-| [Vector-Sort](Cpp/STL/Vector-Sort.cpp) | STL | Easy | 100% |
-| [Print Pretty](Cpp/STL/Print-Pretty.cpp) | STL | Easy | 100% |
-| [Deque-STL](Cpp/STL/Deque-STL.cpp) | STL | Medium | 100% |
+| Challenge | Subdomain | Difficulty | Score | Solution |
+|---|---|---|---|---|
+| Say "Hello, World!" With C++ | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Say-Hello-World-With-Cpp.cpp) |
+| Input and Output | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Input-and-Output.cpp) |
+| Basic Data Types | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Basic-Data-Types.cpp) |
+| Conditional Statements | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Conditional-Statements.cpp) |
+| For Loop | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/For-Loop.cpp) |
+| Functions | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Functions.cpp) |
+| Pointer | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Pointer.cpp) |
+| Arrays Introduction | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Arrays-Introduction.cpp) |
+| Variable Sized Arrays | Introduction | Easy | 100% | [`.cpp`](Cpp/Introduction/Variable-Sized-Arrays.cpp) |
+| StringStream | Strings | Easy | 100% | [`.cpp`](Cpp/Strings/StringStream.cpp) |
+| Strings | Strings | Easy | 100% | [`.cpp`](Cpp/Strings/Strings.cpp) |
+| Structs | Classes | Easy | 100% | [`.cpp`](Cpp/Classes/Structs.cpp) |
+| Class | Classes | Easy | 100% | [`.cpp`](Cpp/Classes/Class.cpp) |
+| Classes and Objects | Classes | Easy | 100% | [`.cpp`](Cpp/Classes/Classes-and-Objects.cpp) |
+| Box It! | Classes | Easy | 100% | [`.cpp`](Cpp/Classes/Box-It.cpp) |
+| Vector-Sort | STL | Easy | 100% | [`.cpp`](Cpp/STL/Vector-Sort.cpp) |
+| Print Pretty | STL | Easy | 100% | [`.cpp`](Cpp/STL/Print-Pretty.cpp) |
+| Deque-STL | STL | Medium | 100% | [`.cpp`](Cpp/STL/Deque-STL.cpp) |
 
 ### Java (12)
 
-| Challenge | Subdomain | Difficulty | Score |
-|---|---|---|---|
-| [Welcome to Java!](Java/Introduction/Welcome-to-Java.java) | Introduction | Easy | 100% |
-| [Java Stdin and Stdout I](Java/Introduction/Java-Stdin-and-Stdout-I.java) | Introduction | Easy | 100% |
-| [Java Stdin and Stdout II](Java/Introduction/Java-Stdin-and-Stdout-II.java) | Introduction | Easy | 100% |
-| [Java If-Else](Java/Introduction/Java-If-Else.java) | Introduction | Easy | 100% |
-| [Java Output Formatting](Java/Introduction/Java-Output-Formatting.java) | Introduction | Easy | 100% |
-| [Java Loops I](Java/Introduction/Java-Loops-I.java) | Introduction | Easy | 100% |
-| [Java Loops II](Java/Introduction/Java-Loops-II.java) | Introduction | Easy | 100% |
-| [Java Datatypes](Java/Introduction/Java-Datatypes.java) | Introduction | Easy | 100% |
-| [Java End-of-file](Java/Introduction/Java-End-of-file.java) | Introduction | Easy | 100% |
-| [Java Static Initializer Block](Java/Introduction/Java-Static-Initializer-Block.java) | Introduction | Easy | 100% |
-| [Java Int to String](Java/Introduction/Java-Int-to-String.java) | Introduction | Easy | 100% |
-| [Java Date and Time](Java/Introduction/Java-Date-and-Time.java) | Introduction | Easy | 100% |
+| Challenge | Subdomain | Difficulty | Score | Solution |
+|---|---|---|---|---|
+| Welcome to Java! | Introduction | Easy | 100% | [`.java`](Java/Introduction/Welcome-to-Java.java) |
+| Java Stdin and Stdout I | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Stdin-and-Stdout-I.java) |
+| Java Stdin and Stdout II | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Stdin-and-Stdout-II.java) |
+| Java If-Else | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-If-Else.java) |
+| Java Output Formatting | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Output-Formatting.java) |
+| Java Loops I | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Loops-I.java) |
+| Java Loops II | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Loops-II.java) |
+| Java Datatypes | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Datatypes.java) |
+| Java End-of-file | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-End-of-file.java) |
+| Java Static Initializer Block | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Static-Initializer-Block.java) |
+| Java Int to String | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Int-to-String.java) |
+| Java Date and Time | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Date-and-Time.java) |
 
-## Methodology & credits
+---
 
-- Solutions extracted from the official HackerRank data export (**Settings → Data Export**), following the flow of [chandrakishorSingh/hackerrank-solutions-extractor](https://github.com/chandrakishorSingh/hackerrank-solutions-extractor) (credit to the original project).
+## ⏳ What's Missing
+
+78 challenges remain across the two tracks — the complete checklist, grouped by subdomain and labeled with official difficulty, lives in [Statistics/progress.md](Statistics/progress.md). Highlights:
+
+- **C++**: finish Strings (1 left), Classes (4 left), STL (4 left); untouched: Inheritance (5), Debugging (4), Other Concepts (8 — includes all 4 Hard challenges)
+- **Java**: 1 left in Introduction; untouched: Strings (11), BigNumber (3), Data Structures (15), OOP (8), Exception Handling (2), Advanced (12)
+
+Subdomain folders will be created as challenges are completed.
+
+---
+
+## 📁 Folder Structure
+
+```
+HackerRank-Solutions/
+├── README.md                  # this file (English)
+├── README.pt-BR.md            # Portuguese version
+├── assets/
+│   └── badges/                # official HackerRank badge SVGs
+├── Cpp/                       # 18 solutions — official track subdomains
+│   ├── Introduction/          # 9/9 solved
+│   ├── Strings/               # 2/3 solved
+│   ├── Classes/               # 4/8 solved
+│   └── STL/                   # 3/7 solved
+├── Java/                      # 12 solutions — official track subdomains
+│   └── Introduction/          # 12/13 solved
+└── Statistics/
+    └── progress.md            # per-subdomain progress + remaining-challenge checklist
+```
+
+---
+
+## 🧩 Methodology & Credits
+
+- Solutions extracted from the **official HackerRank data export** (Settings → Data Export), following the flow of [chandrakishorSingh/hackerrank-solutions-extractor](https://github.com/chandrakishorSingh/hackerrank-solutions-extractor) — credit to the original project.
 - **Deduplication rule:** per challenge, the submission with the highest score is kept; ties keep the first submission recorded in the export (applies to *Basic Data Types*, *For Loop* and *Java Datatypes*).
-- Challenge totals and subdomain classification come from HackerRank's public track listing; folder organization, statistics and bilingual READMEs are this repository's own additions.
+- Challenge totals, subdomain classification and difficulty labels come from HackerRank's public track listing; folder organization, statistics and bilingual READMEs are this repository's own additions.
 - The export file (`*.json.gz`) contains personal data and is **not versioned** here.
+- Related portfolio: [Beecrowd-Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions) — 866 accepted solutions across 546 problems.
+
+---
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/andrequeirozz">HackerRank Profile</a> ·
+  <a href="https://github.com/777SevenSeven">GitHub</a> ·
+  <a href="https://github.com/777SevenSeven/Beecrowd-Resolutions">Beecrowd Solutions</a>
+</p>
