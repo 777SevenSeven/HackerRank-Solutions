@@ -1,8 +1,14 @@
 # HackerRank Solutions
 
+[![Challenges solved](https://img.shields.io/badge/challenges%20solved-30%2F108%20(27.8%25)-brightgreen)](Statistics/progress.md)
+[![Hackos](https://img.shields.io/badge/hackos-324-blue)](https://www.hackerrank.com/profile/andrequeirozz)
+[![Certification](https://img.shields.io/badge/certification-SQL%20(Advanced)-orange)](https://www.hackerrank.com/certificates/94fd64ba3916)
+
 Solutions to [HackerRank](https://www.hackerrank.com) challenges from the account [@andrequeirozz](https://www.hackerrank.com/profile/andrequeirozz).
 
 > Português: veja [README.pt-BR.md](README.pt-BR.md).
+
+![C++ badge](assets/badges/cpp-gold.svg) ![Java badge](assets/badges/java-silver.svg)
 
 ## Profile
 
