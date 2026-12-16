@@ -8,7 +8,7 @@ Solutions to [HackerRank](https://www.hackerrank.com) challenges from the accoun
 
 > Português: veja [README.pt-BR.md](README.pt-BR.md).
 
-![C++ badge](assets/badges/cpp-gold.svg) ![Java badge](assets/badges/java-silver.svg)
+![C++ badge](assets/badges/cpp-badge.svg) ![Java badge](assets/badges/java-badge.svg)
 
 ## Profile
 

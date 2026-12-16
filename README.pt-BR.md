@@ -8,7 +8,7 @@ Soluções dos desafios do [HackerRank](https://www.hackerrank.com) da conta [@a
 
 > English version: see [README.md](README.md).
 
-![C++ badge](assets/badges/cpp-gold.svg) ![Java badge](assets/badges/java-silver.svg)
+![C++ badge](assets/badges/cpp-badge.svg) ![Java badge](assets/badges/java-badge.svg)
 
 ## Perfil
 
