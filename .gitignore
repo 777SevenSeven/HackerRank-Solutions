@@ -1,0 +1,5 @@
+# HackerRank personal data export — contains personal data, never commit
+andrequeirozz_data.json
+andrequeirozz_data.json.gz
+*.json.gz
+node_modules/

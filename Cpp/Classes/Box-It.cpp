@@ -1,0 +1,77 @@
+// HackerRank - Box It!
+// Language: cpp | Score: 100%
+// Source: https://www.hackerrank.com/domains/cpp
+
+
+//Implement the class Box  
+//l,b,h are integers representing the dimensions of the box
+
+class Box {
+        private:
+            int l, b, h;
+
+        public:
+
+        Box() {
+            l = 0;
+            b = 0;
+            h = 0;
+        }
+        Box(int length, int breadth, int height) {
+            l = length;
+            b = breadth;
+            h = height;
+        }
+
+        Box(Box& other) {
+            l = other.l;
+            b = other.b;
+            h = other.h;
+        }
+
+        int getLength() {
+            return l;
+        }
+
+        int getBreadth() {
+            return b;
+        }
+
+        int getHeight() {
+            return h;
+        }
+
+        long long CalculateVolume() {
+            return 1LL * l * b * h;
+        }
+        
+       friend bool operator<(Box& A, Box& B) {
+        return (A.l < B.l) ||
+               (A.l == B.l && A.b < B.b) ||
+               (A.l == B.l && A.b == B.b && A.h < B.h);
+        }
+
+        friend ostream& operator<<(ostream& out, Box& B) {
+            out << B.l << " " << B.b << " " << B.h;
+            return out;
+        }
+};
+// The class should have the following functions : 
+
+// Constructors: 
+// Box();
+// Box(int,int,int);
+// Box(Box);
+
+
+// int getLength(); // Return box's length
+// int getBreadth (); // Return box's breadth
+// int getHeight ();  //Return box's height
+// long long CalculateVolume(); // Return the volume of the box
+
+//Overload operator < as specified
+//bool operator<(Box& b)
+
+//Overload operator << as specified
+//ostream& operator<<(ostream& out, Box& B)
+
