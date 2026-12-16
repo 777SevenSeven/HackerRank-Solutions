@@ -11,6 +11,17 @@ Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listag
 
 **Total: 30/108 desafios (27.8%)** — 46 submissões no export, 324 hackos, certificação SQL (Advanced) verificada.
 
+## Ranking
+
+O HackerRank não possui leaderboard global único: cada track ranqueia por pontos e cada contest ranqueado usa rating ELO.
+
+| Track | Pontos | Posição no leaderboard |
+|---|---|---|
+| C++ | 270 | #146.890 |
+| Java | 113 | #625.763 |
+
+Sem participação em contests ranqueados até o momento — sem rating ELO e sem medalhas. Dados via endpoint público `/rest/hackers/andrequeirozz/scores_elo` (dez/2026).
+
 ## Progresso por dificuldade
 
 | Linguagem | Dificuldade | Resolvidos | Total | Progresso |

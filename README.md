@@ -13,7 +13,12 @@ Solutions to [HackerRank](https://www.hackerrank.com) challenges from the accoun
 | Hackos | 324 |
 | Challenges solved (score 100%) | 30 / 108 (27.8%) |
 | Certifications | [SQL (Advanced)](https://www.hackerrank.com/certificates/94fd64ba3916) — verified (source: [public profile](https://www.hackerrank.com/profile/andrequeirozz)) |
+| Practice rank — C++ track | #146,890 (270 pts) |
+| Practice rank — Java track | #625,763 (113 pts) |
+| Contests / ELO rating | None yet — no rated contest participation |
 | GitHub | [777SevenSeven](https://github.com/777SevenSeven) |
+
+> **About ranking:** HackerRank has no single global leaderboard. Practice tracks rank users by points per domain (shown above, from the public `scores_elo` endpoint); rated contests use an ELO rating with per-contest global rank and medals. This account has not participated in rated contests yet, so there is no ELO rating or medals.
 
 ## Progress
 
