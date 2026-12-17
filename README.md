@@ -133,7 +133,8 @@ Five technical walkthroughs — problem, approach, concepts and complexity — i
 
 Every solution below reached **100% score** — the best submission per challenge (72 total submissions in the export; 13 failed attempts were superseded by later ones).
 
-### C (25) — 100% of the track
+<details>
+<summary><strong>C (25) — 100% of the track 🏆</strong></summary>
 
 | Challenge | Subdomain | Difficulty | Score | Solution |
 |---|---|---|---|---|
@@ -162,6 +163,8 @@ Every solution below reached **100% score** — the best submission per challeng
 | Small Triangles, Large Triangles | Structs and Enums | Medium | 100% | [`.c`](C/Structs-and-Enums/Small-Triangles-Large-Triangles.c) |
 | Post Transition | Structs and Enums | Hard | 100% | [`.c`](C/Structs-and-Enums/Post-Transition.c) |
 | Structuring the Document | Structs and Enums | Hard | 100% | [`.c`](C/Structs-and-Enums/Structuring-the-Document.c) |
+
+</details>
 
 ### C++ (19)
 

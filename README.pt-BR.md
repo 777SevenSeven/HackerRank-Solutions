@@ -133,7 +133,8 @@ Cinco análises técnicas — problema, abordagem, conceitos e complexidade — 
 
 Todas as soluções abaixo atingiram **score 100%** — a melhor submissão de cada desafio (72 submissões no total no export; 13 tentativas falhas foram superadas por tentativas posteriores).
 
-### C (25) — 100% da trilha
+<details>
+<summary><strong>C (25) — 100% da trilha 🏆</strong></summary>
 
 | Desafio | Subdomínio | Dificuldade | Score | Solução |
 |---|---|---|---|---|
@@ -162,6 +163,8 @@ Todas as soluções abaixo atingiram **score 100%** — a melhor submissão de c
 | Small Triangles, Large Triangles | Structs and Enums | Medium | 100% | [`.c`](C/Structs-and-Enums/Small-Triangles-Large-Triangles.c) |
 | Post Transition | Structs and Enums | Hard | 100% | [`.c`](C/Structs-and-Enums/Post-Transition.c) |
 | Structuring the Document | Structs and Enums | Hard | 100% | [`.c`](C/Structs-and-Enums/Structuring-the-Document.c) |
+
+</details>
 
 ### C++ (19)
 
