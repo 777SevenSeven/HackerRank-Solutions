@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="200" viewBox="0 0 660 200" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <text x="10" y="26" font-size="17" font-weight="700" fill="#1b1f24">Practice track progress</text>
+  <text x="10" y="44" font-size="12" fill="#57606a">56 of 133 challenges solved — 42.1% — snapshot Dec 17, 2026</text>
+
+  <!-- C -->
+  <text x="10" y="76" font-size="13" font-weight="600" fill="#1b1f24">C</text>
+  <rect x="50" y="62" width="470" height="24" rx="5" fill="#eaeef2"/>
+  <rect x="50" y="62" width="470" height="24" rx="5" fill="#e3b505"/>
+  <text x="532" y="79" font-size="12" font-weight="600" fill="#1b1f24">25/25 · 100%</text>
+
+  <!-- C++ -->
+  <text x="10" y="116" font-size="13" font-weight="600" fill="#1b1f24">C++</text>
+  <rect x="50" y="102" width="470" height="24" rx="5" fill="#eaeef2"/>
+  <rect x="50" y="102" width="203" height="24" rx="5" fill="#329af0"/>
+  <text x="532" y="119" font-size="12" font-weight="600" fill="#1b1f24">19/44 · 43.2%</text>
+
+  <!-- Java -->
+  <text x="10" y="156" font-size="13" font-weight="600" fill="#1b1f24">Java</text>
+  <rect x="50" y="142" width="470" height="24" rx="5" fill="#eaeef2"/>
+  <rect x="50" y="142" width="88" height="24" rx="5" fill="#f76707"/>
+  <text x="532" y="159" font-size="12" font-weight="600" fill="#1b1f24">12/64 · 18.8%</text>
+</svg>

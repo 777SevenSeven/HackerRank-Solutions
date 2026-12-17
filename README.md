@@ -6,6 +6,8 @@
 
 Public technical portfolio with **56 accepted solutions** (score **100%**) across the **C**, **C++** and **Java** practice tracks on [HackerRank](https://www.hackerrank.com/profile/andrequeirozz) — including a **100% completion of the entire C track** and the **#1 position on the C leaderboard** — organized by **language** and **official track subdomain**, extracted from the account's official data export.
 
+<p align="center"><img src="assets/charts/progress.svg" alt="Progress chart: C 25/25 (100%), C++ 19/44 (43.2%), Java 12/64 (18.8%)" width="660"></p>
+
 ---
 
 ## 🏆 HackerRank Achievements
@@ -34,6 +36,12 @@ Public technical portfolio with **56 accepted solutions** (score **100%**) acros
 
 <a href="https://www.hackerrank.com/certificates/94fd64ba3916"><img src="assets/certificates/sql-advanced-cert.png" alt="SQL (Advanced) — Verified certificate card from HackerRank" width="360"></a>
 
+### 🖼️ Evidence
+
+Badges captured from the [public HackerRank profile](https://www.hackerrank.com/profile/andrequeirozz) on **December 17, 2026** — point-in-time evidence; rankings and badge levels may change as new submissions arrive.
+
+<a href="https://www.hackerrank.com/profile/andrequeirozz"><img src="assets/evidence/profile-badges-2026-12-17.png" alt="HackerRank profile badges: C gold, C++ gold, Java silver" width="520"></a>
+
 ---
 
 ## 🧭 Quick Navigation
@@ -45,6 +53,7 @@ Public technical portfolio with **56 accepted solutions** (score **100%**) acros
 | 🎯 Difficulty distribution | [Difficulty Distribution](#-difficulty-distribution) |
 | 💻 Language breakdown | [Languages Used](#-languages-used) |
 | 🧩 Concepts covered | [Concepts Covered](#-concepts-covered) |
+| ⭐ Technical walkthroughs | [Featured Solutions](#-featured-solutions) |
 | 📑 All 56 solutions | [Challenges Solved](#-challenges-solved) |
 | ⏳ Remaining challenges | [What's Missing](#-whats-missing) |
 | 📁 Repository layout | [Folder Structure](#-folder-structure) |
@@ -105,6 +114,18 @@ Verified across the accepted solutions in this repository:
 - **C**: standard I/O, functions (incl. variadic), pointers, arrays & dynamic allocation, strings, structs & enums, bitwise operators, recursion
 - **C++**: iostream/stdio I/O, functions, pointers, arrays & variable-length arrays, classes & objects, structs, STL (`vector`, `deque`, sort/lower_bound idioms), `stringstream`
 - **Java**: standard I/O (`Scanner`, `BufferedReader`), formatted output (`String.format`), loops, primitive/wrapper types, `StringBuilder`, `Date`/`Calendar`, static initialization blocks
+
+---
+
+## ⭐ Featured Solutions
+
+Five technical walkthroughs — problem, approach, concepts and complexity — in [docs/featured-solutions.md](docs/featured-solutions.md):
+
+- **Querying the Document** (C, Hard) — 4-level pointer hierarchy + delimiter-driven parser
+- **Structuring the Document** (C, Hard) — same problem via nested structs, single-pass state machine
+- **Sorting Array of Strings** (C, Hard) — function-pointer comparators + distinct-char counting
+- **Post Transition** (C, Hard) — in-place stable partition across nested structs
+- **Deque-STL** (C++, Medium) — monotonic deque sliding-window maximum, O(n)
 
 ---
 
@@ -203,7 +224,12 @@ HackerRank-Solutions/
 ├── README.md                  # this file (English)
 ├── README.pt-BR.md            # Portuguese version
 ├── assets/
-│   └── badges/                # official HackerRank badge SVGs
+│   ├── badges/                # official HackerRank badge SVGs
+│   ├── certificates/          # SQL (Advanced) certificate card screenshot
+│   ├── charts/                # progress chart (SVG)
+│   └── evidence/              # dated profile screenshots
+├── docs/
+│   └── featured-solutions.md  # technical walkthroughs of 5 solutions
 ├── C/                         # 25 solutions — 100% of the track
 │   ├── Introduction/          # 5/5 solved
 │   ├── Conditionals-and-Loops/ # 5/5 solved
@@ -228,6 +254,7 @@ HackerRank-Solutions/
 - Solutions extracted from the **official HackerRank data export** (Settings → Data Export), following the flow of [chandrakishorSingh/hackerrank-solutions-extractor](https://github.com/chandrakishorSingh/hackerrank-solutions-extractor) — credit to the original project.
 - **Deduplication rule:** per challenge, the submission with the highest score is kept; ties keep the first submission recorded in the export (applies to *Basic Data Types*, *For Loop* and *Java Datatypes*).
 - Challenge totals, subdomain classification and difficulty labels come from HackerRank's public track listing; folder organization, statistics and bilingual READMEs are this repository's own additions.
+- **Leaderboard figures:** positions come from the public profile endpoints (`badges`, `scores_elo`). Ranked-user totals are *estimates* — the last page of the public practice leaderboard × 21 users/page (the final page may be partial). "Top X%" = position ÷ estimated total. Treat the totals as order-of-magnitude context, not exact competitor counts.
 - The export file (`*.json.gz`) contains personal data and is **not versioned** here.
 - Related portfolio: [Beecrowd-Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions) — 866 accepted solutions across 546 problems.
 
