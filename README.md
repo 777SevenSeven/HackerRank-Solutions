@@ -169,7 +169,6 @@ Every solution below reached **100% score** — the best submission per challeng
 
 | Challenge | Subdomain | Difficulty | Score | Solution |
 |---|---|---|---|---|
-
 | Welcome to Java! | Introduction | Easy | 100% | [`.java`](Java/Introduction/Welcome-to-Java.java) |
 | Java Stdin and Stdout I | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Stdin-and-Stdout-I.java) |
 | Java Stdin and Stdout II | Introduction | Easy | 100% | [`.java`](Java/Introduction/Java-Stdin-and-Stdout-II.java) |
