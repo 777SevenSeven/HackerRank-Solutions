@@ -265,6 +265,10 @@ HackerRank-Solutions/
 - O arquivo de exportação (`*.json.gz`) contém dados pessoais e **não é versionado** aqui.
 - Portfólio relacionado: [Beecrowd-Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions) — 866 soluções aceitas em 546 problemas.
 
+## ⭐ Gostou do que viu?
+
+Se este catálogo ajudar você a se preparar para desafios técnicos ou descobrir um caminho de aprendizado, considere dar uma estrela — ajuda outras pessoas a encontrá-lo.
+
 ---
 
 <p align="center">
