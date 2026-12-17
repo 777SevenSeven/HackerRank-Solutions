@@ -89,6 +89,8 @@ Badges capturadas do [perfil público do HackerRank](https://www.hackerrank.com/
 
 ## 🎯 Distribuição por Dificuldade
 
+<p align="center"><img src="assets/charts/difficulty.svg" alt="Gráfico de barras agrupadas: desafios resolvidos por dificuldade e linguagem — C, C++, Java" width="520"></p>
+
 | Linguagem | Easy | Medium | Hard |
 |:---|:---:|:---:|:---:|
 | C | 12 / 12 (100%) | 9 / 9 (100%) | 4 / 4 (100%) |
