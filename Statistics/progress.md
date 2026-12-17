@@ -6,10 +6,11 @@ Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listag
 
 | Linguagem | Resolvidos | Total de desafios | Progresso | Faltam |
 |---|---|---|---|---|
-| C++ | 18 | 44 | 40.9% | 26 |
+| C | 25 | 25 | 100.0% | 0 |
+| C++ | 19 | 44 | 43.2% | 25 |
 | Java | 12 | 64 | 18.8% | 52 |
 
-**Total: 30/108 desafios (27.8%)** — 46 submissões no export, 324 hackos, certificação SQL (Advanced) verificada.
+**Total: 56/133 desafios (42.1%)** — 72 submissões no export, 582 hackos, certificação SQL (Advanced) verificada.
 
 ## Ranking
 
@@ -17,16 +18,20 @@ O HackerRank não possui leaderboard global único: cada track ranqueia por pont
 
 | Track | Pontos | Posição no leaderboard |
 |---|---|---|
-| C++ | 270 | #146.890 |
-| Java | 113 | #625.763 |
+| C | 620 | #1 |
+| C++ | 280 | #134,931 |
+| Java | 113 | #625,876 |
 
-Sem participação em contests ranqueados até o momento — sem rating ELO e sem medalhas. Dados via endpoint público `/rest/hackers/andrequeirozz/scores_elo` (dez/2026).
+Sem participação em contests ranqueados até o momento — sem rating ELO e sem medalhas. Dados via endpoints públicos `/rest/hackers/andrequeirozz/{badges,scores_elo}` (dez/2026).
 
 ## Progresso por dificuldade
 
 | Linguagem | Dificuldade | Resolvidos | Total | Progresso |
 |---|---|---|---|---|
-| C++ | Easy | 17 | 27 | 63% |
+| C | Easy | 12 | 12 | 100% |
+| C | Medium | 9 | 9 | 100% |
+| C | Hard | 4 | 4 | 100% |
+| C++ | Easy | 18 | 27 | 67% |
 | C++ | Medium | 1 | 13 | 8% |
 | C++ | Hard | 0 | 4 | 0% |
 | Java | Easy | 12 | 48 | 25% |
@@ -36,10 +41,15 @@ Sem participação em contests ranqueados até o momento — sem rating ELO e se
 
 | Linguagem | Subdomínio | Resolvidos | Total | Progresso |
 |---|---|---|---|---|
+| C | Introduction | 5 | 5 | 100% |
+| C | Conditionals and Loops | 5 | 5 | 100% |
+| C | Arrays and Strings | 5 | 5 | 100% |
+| C | Functions | 6 | 6 | 100% |
+| C | Structs and Enums | 4 | 4 | 100% |
 | C++ | Introduction | 9 | 9 | 100% |
 | C++ | Strings | 2 | 3 | 67% |
 | C++ | Classes | 4 | 8 | 50% |
-| C++ | STL | 3 | 7 | 43% |
+| C++ | STL | 4 | 7 | 57% |
 | C++ | Inheritance | 0 | 5 | 0% |
 | C++ | Debugging | 0 | 4 | 0% |
 | C++ | Other Concepts | 0 | 8 | 0% |
@@ -52,6 +62,8 @@ Sem participação em contests ranqueados até o momento — sem rating ELO e se
 | Java | Advanced | 0 | 12 | 0% |
 
 ## O que falta
+
+### C
 
 ### C++
 
@@ -66,9 +78,8 @@ Sem participação em contests ranqueados até o momento — sem rating ELO e se
 - [ ] Virtual Functions _(Medium)_
 - [ ] Abstract Classes - Polymorphism _(Hard)_
 
-#### STL — 3/7 resolvidos
+#### STL — 4/7 resolvidos
 
-- [ ] Vector-Erase _(Easy)_
 - [ ] Lower Bound-STL _(Easy)_
 - [ ] Sets-STL _(Easy)_
 - [ ] Maps-STL _(Easy)_
@@ -178,6 +189,31 @@ Sem participação em contests ranqueados até o momento — sem rating ELO e se
 
 | Desafio | Linguagem | Subdomínio | Dificuldade | Arquivo |
 |---|---|---|---|---|
+| 1D Arrays in C | C | Arrays and Strings | Medium | `C/Arrays-and-Strings/1D-Arrays-in-C.c` |
+| Array Reversal | C | Arrays and Strings | Medium | `C/Arrays-and-Strings/Array-Reversal.c` |
+| Digit Frequency | C | Arrays and Strings | Medium | `C/Arrays-and-Strings/Digit-Frequency.c` |
+| Dynamic Array in C | C | Arrays and Strings | Medium | `C/Arrays-and-Strings/Dynamic-Array-in-C.c` |
+| Printing Tokens | C | Arrays and Strings | Medium | `C/Arrays-and-Strings/Printing-Tokens.c` |
+| Bitwise Operators | C | Conditionals and Loops | Easy | `C/Conditionals-and-Loops/Bitwise-Operators.c` |
+| Conditional Statements in C | C | Conditionals and Loops | Easy | `C/Conditionals-and-Loops/Conditional-Statements-in-C.c` |
+| For Loop in C | C | Conditionals and Loops | Easy | `C/Conditionals-and-Loops/For-Loop-in-C.c` |
+| Printing Pattern Using Loops | C | Conditionals and Loops | Medium | `C/Conditionals-and-Loops/Printing-Pattern-Using-Loops.c` |
+| Sum of Digits of a Five Digit Number | C | Conditionals and Loops | Easy | `C/Conditionals-and-Loops/Sum-of-Digits-of-a-Five-Digit-Number.c` |
+| Calculate the Nth term | C | Functions | Easy | `C/Functions/Calculate-the-Nth-term.c` |
+| Permutations of Strings | C | Functions | Medium | `C/Functions/Permutations-of-Strings.c` |
+| Querying the Document | C | Functions | Hard | `C/Functions/Querying-the-Document.c` |
+| Sorting Array of Strings | C | Functions | Hard | `C/Functions/Sorting-Array-of-Strings.c` |
+| Students Marks Sum | C | Functions | Easy | `C/Functions/Students-Marks-Sum.c` |
+| Variadic functions in C | C | Functions | Medium | `C/Functions/Variadic-functions-in-C.c` |
+| Functions in C | C | Introduction | Easy | `C/Introduction/Functions-in-C.c` |
+| "Hello World!" in C | C | Introduction | Easy | `C/Introduction/Hello-World-in-C.c` |
+| Playing With Characters | C | Introduction | Easy | `C/Introduction/Playing-With-Characters.c` |
+| Pointers in C | C | Introduction | Easy | `C/Introduction/Pointers-in-C.c` |
+| Sum and Difference of Two Numbers | C | Introduction | Easy | `C/Introduction/Sum-and-Difference-of-Two-Numbers.c` |
+| Boxes through a Tunnel | C | Structs and Enums | Easy | `C/Structs-and-Enums/Boxes-through-a-Tunnel.c` |
+| Post Transition | C | Structs and Enums | Hard | `C/Structs-and-Enums/Post-Transition.c` |
+| Small Triangles, Large Triangles | C | Structs and Enums | Medium | `C/Structs-and-Enums/Small-Triangles-Large-Triangles.c` |
+| Structuring the Document | C | Structs and Enums | Hard | `C/Structs-and-Enums/Structuring-the-Document.c` |
 | Box It! | C++ | Classes | Easy | `Cpp/Classes/Box-It.cpp` |
 | Class | C++ | Classes | Easy | `Cpp/Classes/Class.cpp` |
 | Classes and Objects | C++ | Classes | Easy | `Cpp/Classes/Classes-and-Objects.cpp` |
@@ -193,6 +229,7 @@ Sem participação em contests ranqueados até o momento — sem rating ELO e se
 | Variable Sized Arrays | C++ | Introduction | Easy | `Cpp/Introduction/Variable-Sized-Arrays.cpp` |
 | Deque-STL | C++ | STL | Medium | `Cpp/STL/Deque-STL.cpp` |
 | Print Pretty | C++ | STL | Easy | `Cpp/STL/Print-Pretty.cpp` |
+| Vector-Erase | C++ | STL | Easy | `Cpp/STL/Vector-Erase.cpp` |
 | Vector-Sort | C++ | STL | Easy | `Cpp/STL/Vector-Sort.cpp` |
 | Strings | C++ | Strings | Easy | `Cpp/Strings/Strings.cpp` |
 | StringStream | C++ | Strings | Easy | `Cpp/Strings/StringStream.cpp` |
