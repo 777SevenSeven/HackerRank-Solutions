@@ -99,6 +99,8 @@ Badges capturadas do [perfil público do HackerRank](https://www.hackerrank.com/
 
 ## 💻 Linguagens Utilizadas
 
+<p align="center"><img src="assets/charts/language-radar.svg" alt="Gráfico radar: conclusão das trilhas — C 100%, C++ 43.2%, Java 18.8%" width="400"></p>
+
 | Linguagem | Soluções | Cobertura das trilhas |
 |:---|:---:|:---|
 | **C** | 25 | Todos os 5 subdomínios — 100% da trilha |

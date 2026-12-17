@@ -99,6 +99,8 @@ Badges captured from the [public HackerRank profile](https://www.hackerrank.com/
 
 ## 💻 Languages Used
 
+<p align="center"><img src="assets/charts/language-radar.svg" alt="Radar chart: track completion — C 100%, C++ 43.2%, Java 18.8%" width="400"></p>
+
 | Language | Solutions | Track coverage |
 |:---|:---:|:---|
 | **C** | 25 | All 5 subdomains — 100% of the track |
