@@ -29,6 +29,10 @@ Public technical portfolio with **56 accepted solutions** (score **100%**) acros
 
 > *Metrics snapshot as of **December 17, 2026** — rankings and track totals may have changed since. Sources: official HackerRank data export + public track/leaderboard endpoints.*
 
+### 📜 Certification
+
+<a href="https://www.hackerrank.com/certificates/94fd64ba3916"><img src="assets/certificates/sql-advanced-cert.png" alt="SQL (Advanced) — Verified certificate card from HackerRank" width="360"></a>
+
 ---
 
 ## 🧭 Quick Navigation

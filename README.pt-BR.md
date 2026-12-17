@@ -29,6 +29,10 @@ Portfólio técnico público com **56 soluções aceitas** (score **100%**) nas 
 
 > *Métricas coletadas em **17 de dezembro de 2026** — rankings e totais das trilhas podem ter mudado desde então. Fontes: export oficial de dados do HackerRank + endpoints públicos de tracks/leaderboard.*
 
+### 📜 Certificação
+
+<a href="https://www.hackerrank.com/certificates/94fd64ba3916"><img src="assets/certificates/sql-advanced-cert.png" alt="SQL (Advanced) — cartão de certificado verificado do HackerRank" width="360"></a>
+
 ---
 
 ## 🧭 Navegação Rápida
