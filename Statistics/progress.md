@@ -16,13 +16,15 @@ Fontes: export oficial de dados da conta (`andrequeirozz_data.json.gz`) + listag
 
 O HackerRank não possui leaderboard global único: cada track ranqueia por pontos e cada contest ranqueado usa rating ELO.
 
-| Track | Pontos | Posição no leaderboard |
-|---|---|---|
-| C | 620 | #1 |
-| C++ | 280 | #134,931 |
-| Java | 113 | #625,876 |
+| Track | Pontos | Posição | Usuários ranqueados (est.) | Top % |
+|---|---|---|---|---|
+| C | 620 | #1 | ~1.787.058 | ~0.00006% |
+| C++ | 280 | #134.931 | ~1.969.149 | ~6.9% |
+| Java | 113 | #625.876 | ~3.381.714 | ~18.5% |
 
-Sem participação em contests ranqueados até o momento — sem rating ELO e sem medalhas. Dados via endpoints públicos `/rest/hackers/andrequeirozz/{badges,scores_elo}` (dez/2026).
+Estimativa do total de ranqueados: última página do leaderboard de prática (`hackerrank.com/leaderboard?track={c,cpp,java}&type=practice`) × 21 usuários/página — a página final pode ser parcial, então o total real pode ser ligeiramente menor. Posições via endpoints públicos `/rest/hackers/andrequeirozz/{badges,scores_elo}` (dez/2026).
+
+Sem participação em contests ranqueados até o momento — sem rating ELO e sem medalhas.
 
 ## Progresso por dificuldade
 

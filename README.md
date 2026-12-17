@@ -12,17 +12,18 @@ Public technical portfolio with **56 accepted solutions** (score **100%**) acros
 
 [![Challenges solved](https://img.shields.io/badge/Challenges%20Solved-56%20of%20133%20%2842.1%25%29-brightgreen)](Statistics/progress.md)
 [![Hackos](https://img.shields.io/badge/Hackos-582-blue)](https://www.hackerrank.com/profile/andrequeirozz)
-[![C leaderboard](https://img.shields.io/badge/C%20Leaderboard-%231%20%28620%20pts%29-gold)](https://www.hackerrank.com/domains/c)
-[![C++ rank](https://img.shields.io/badge/C%2B%2B%20Leaderboard-%23134%2C931%20%28280%20pts%29-informational)](https://www.hackerrank.com/domains/cpp)
+[![C leaderboard](https://img.shields.io/badge/C%20Leaderboard-%231%20of%20~1.79M%20(top%200.00006%25)-gold)](https://www.hackerrank.com/domains/c)
+[![C++ rank](https://img.shields.io/badge/C%2B%2B%20Leaderboard-%23134%2C931%20of%20~1.97M%20(top%206.9%25)-informational)](https://www.hackerrank.com/domains/cpp)
+[![Java rank](https://img.shields.io/badge/Java%20Leaderboard-%23625%2C876%20of%20~3.38M%20(top%2018.5%25)-blue)](https://www.hackerrank.com/domains/java)
 [![Certification](https://img.shields.io/badge/Certification-SQL%20%28Advanced%29-orange)](https://www.hackerrank.com/certificates/94fd64ba3916)
 
 | Metric | Achievement | Context / Reference |
 |:---|:---|:---|
 | ✅ **Accepted solutions** | **56** | Best submission per challenge, all at **100% score** (72 total submissions in the export) |
 | 📚 **Challenges solved** | **56 of 133** | **42.1%** of the C (25) + C++ (44) + Java (64) practice tracks |
-| 🥇 **C track** | **25 of 25 — 100%** | Complete track — leaderboard rank **#1** (620 pts) |
-| 🥈 **C++ track** | **19 of 44** | **43.2%** — leaderboard rank **#134,931** (280 pts) |
-| ☕ **Java track** | **12 of 64** | **18.8%** — leaderboard rank **#625,876** (113 pts) |
+| 🥇 **C track** | **25 of 25 — 100%** | Complete track — leaderboard **#1 of ~1.79M** ranked users (620 pts, top ~0.00006%) |
+| 🥈 **C++ track** | **19 of 44** | **43.2%** — leaderboard **#134,931 of ~1.97M** (~top 6.9%, 280 pts) |
+| ☕ **Java track** | **12 of 64** | **18.8%** — leaderboard **#625,876 of ~3.38M** (~top 18.5%, 113 pts) |
 | ⭐ **Hackos** | **582** | Points earned across all HackerRank activities |
 | 📜 **Certification** | **SQL (Advanced)** | Verified certificate — 60 min, 2 questions ([credential](https://www.hackerrank.com/certificates/94fd64ba3916)) |
 | 🏅 **Contests / ELO** | — | No rated contest participation yet |
